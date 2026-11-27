@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and enquiry | Nimcos Foods</title>
+  <meta name="description" content="Contact Nimcos Foods. Customer care +91 77488 88028, WhatsApp +91 79996 95545, email nimcofood26@gmail.com. Send a product or bulk enquiry.">
+  <meta name="theme-color" content="#FFF6E6">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-contact">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero contact-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+        <h1 class="page-title">Let's talk snacks</h1>
+        <p class="page-lede">For orders, bulk supply or anything else, reach us the way that suits you.</p>
+      </div>
+    </section>
+
+    <section class="contact container">
+      <aside class="contact-cards" aria-label="Contact details" id="contact-cards"></aside>
+
+      <div class="form-wrap" id="enquiry">
+        <h2 class="section-title sm">Enquiry form</h2>
+        <p class="form-intro" id="form-intro">Fill this in and choose how to send it. Your message opens in WhatsApp or your email app with everything filled in. It is sent only when you press send there.</p>
+
+        <form id="enquiry-form" novalidate>
+          <div class="f-grid">
+            <div class="field">
+              <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="e-name">
+              <p class="f-err" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-mobile">Mobile number <span class="req" aria-hidden="true">*</span></label>
+              <div class="prefix-input"><span aria-hidden="true">+91</span>
+                <input id="f-mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="14" aria-describedby="e-mobile">
+              </div>
+              <p class="f-err" id="e-mobile"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="opt">(optional)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="e-email">
+              <p class="f-err" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-product">Product of interest <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-product" name="product" required aria-describedby="e-product"></select>
+              <p class="f-err" id="e-product"></p>
+            </div>
+            <div class="field">
+              <label for="f-qty">Quantity or requirement <span class="opt">(optional)</span></label>
+              <input id="f-qty" name="quantity" type="text" placeholder="e.g. 10 cartons, weekly supply">
+            </div>
+            <div class="field">
+              <label for="f-city">City <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-city" name="city" type="text" autocomplete="address-level2" required aria-describedby="e-city">
+              <p class="f-err" id="e-city"></p>
+            </div>
+            <div class="field">
+              <label for="f-state">State <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-state" name="state" required aria-describedby="e-state"></select>
+              <p class="f-err" id="e-state"></p>
+            </div>
+            <div class="field full">
+              <label for="f-msg">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-msg" name="message" rows="4" required minlength="5" aria-describedby="e-msg"></textarea>
+              <p class="f-err" id="e-msg"></p>
+            </div>
+            <!-- spam trap: real visitors never see or fill this -->
+            <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+          </div>
+
+          <div class="form-actions" id="form-actions"></div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="noscript">Call +91 77488 88028, WhatsApp +91 79996 95545 or email nimcofood26@gmail.com.</p></noscript>
+
+  <script src="js/config/site-config.js"></script>
+  <script src="js/data/categories.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages/contact.js"></script>
+</body>
+</html>

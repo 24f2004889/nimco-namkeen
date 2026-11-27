@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us | Nimcos Foods</title>
+  <meta name="description" content="Nimcos Foods sells Nimco's namkeen and snacks in ₹5 packs, supplied across Madhya Pradesh, Uttar Pradesh and Maharashtra.">
+  <meta name="theme-color" content="#FFF6E6">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-about">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <section class="about-hero">
+      <div class="container about-hero-grid">
+        <div class="about-hero-copy" data-reveal>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>About us</span></nav>
+          <h1 class="page-title">Small packs.<br>Proper crunch.</h1>
+          <p class="page-lede">
+            Nimcos Foods sells namkeen and snacks under the Nimco's name. Every pack in our range
+            costs ₹5, so a good snack is always within reach, at home, at the shop counter or on the road.
+          </p>
+        </div>
+        <div class="texture-stack" aria-hidden="true" data-reveal style="--d:1">
+          <div class="tx tx-1" style="background-image:url(assets/images/decorative/texture-chana.webp)"></div>
+          <div class="tx tx-2" style="background-image:url(assets/images/decorative/texture-matar.webp)"></div>
+          <div class="tx tx-3" style="background-image:url(assets/images/decorative/texture-bhujia.webp)"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-facts container" aria-label="Nimcos Foods at a glance">
+      <div class="fact" data-reveal style="--d:0"><span class="fact-big" id="fact-products">14</span><span class="fact-label">snacks in the range</span></div>
+      <div class="fact" data-reveal style="--d:1"><span class="fact-big" id="fact-cats">4</span><span class="fact-label">categories</span></div>
+      <div class="fact" data-reveal style="--d:2"><span class="fact-big">₹5</span><span class="fact-label">every pack</span></div>
+      <div class="fact" data-reveal style="--d:3"><span class="fact-big" id="fact-states">3</span><span class="fact-label">states we supply</span></div>
+    </section>
+
+    <section class="about-story container" id="about-story" hidden aria-labelledby="story-title">
+      <h2 class="section-title" id="story-title">Our story</h2>
+      <div class="story-body" id="story-body"></div>
+    </section>
+
+    <section class="about-range" aria-labelledby="range-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Products</p>
+          <h2 class="section-title" id="range-title">The range</h2>
+        </div>
+        <div class="range-cards" id="range-cards"></div>
+      </div>
+    </section>
+
+    <section class="about-where container" aria-labelledby="where-title">
+      <div class="where-card" data-reveal>
+        <div>
+          <p class="eyebrow">Supply</p>
+          <h2 class="section-title" id="where-title">Where you'll find us</h2>
+          <p>We currently supply in <span id="where-regions"></span>. If you run a shop or distribution business in these states, we'd like to hear from you.</p>
+          <div class="where-ctas">
+            <a class="btn btn-red" href="contact.html#enquiry">Send an enquiry</a>
+            <a class="btn btn-ghost" id="where-call" href="tel:+917748888028">Call customer care</a>
+          </div>
+        </div>
+        <ul class="region-list dark" id="about-regions"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="noscript">Call us on +91 77488 88028.</p></noscript>
+
+  <script src="js/config/site-config.js"></script>
+  <script src="js/data/categories.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/core.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var N = window.Nimcos, D = N.Data, C = N.CFG;
+      N.$("#fact-products").textContent = D.products.length;
+      N.$("#fact-cats").textContent = D.categories.length;
+      N.$("#fact-states").textContent = C.contact.supplyRegions.length;
+      var r = C.contact.supplyRegions;
+      N.$("#where-regions").textContent = r.length > 1 ? r.slice(0, -1).join(", ") + " and " + r[r.length - 1] : r.join("");
+      N.$("#where-call").href = N.Links.tel();
+      N.$("#about-regions").innerHTML = r.map(function (x, i) { return '<li data-reveal style="--d:' + i + '">' + N.I.pin + "<span>" + N.esc(x) + "</span></li>"; }).join("");
+      if (C.about && C.about.story && C.about.story.trim()) {
+        N.$("#about-story").hidden = false;
+        N.$("#story-body").innerHTML = C.about.story.trim().split(/\n\s*\n/).map(function (p) { return "<p>" + N.esc(p) + "</p>"; }).join("");
+      }
+      N.$("#range-cards").innerHTML = D.categories.map(function (c, i) {
+        var items = D.byCategory(c.id);
+        var packs = items.slice(0, 3).map(function (p, j) { return '<img class="rc-pack rc-' + (j + 1) + '" src="' + D.thumb(p) + '" alt="" loading="lazy" width="420" height="520">'; }).join("");
+        return '<a class="range-card accent-' + c.accent + '" href="' + N.Links.category(c) + '" data-reveal style="--d:' + (i % 4) + '">' +
+          '<div class="rc-packs" aria-hidden="true">' + packs + "</div>" +
+          '<div class="rc-body"><h3>' + N.esc(c.name) + "</h3><p>" + N.esc(c.description || "") + '</p><span class="rc-link">' + items.length + " products " + N.I.arrow + "</span></div></a>";
+      }).join("");
+      N.observeReveals();
+    });
+  </script>
+</body>
+</html>

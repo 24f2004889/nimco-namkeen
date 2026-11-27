@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nimcos Foods | Namkeen and snacks in ₹5 packs</title>
+  <meta name="description" content="Nimco's namkeen and snacks: peanuts, dal, matar, mixtures, bhujia, papad and popcorn in ₹5 packs. Supplied across Madhya Pradesh, Uttar Pradesh and Maharashtra.">
+  <meta property="og:title" content="Nimcos Foods">
+  <meta property="og:description" content="Namkeen and snacks in handy ₹5 packs.">
+  <meta property="og:image" content="assets/images/products/masala-peanuts.webp">
+  <meta name="theme-color" content="#FFF6E6">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-sun" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <img class="hero-logo" src="assets/logo/nimcos-logo.webp" alt="Nimco's Namkeen and Sweets" width="420" height="246" onerror="this.onerror=null;this.src='assets/logo/nimcos-logo.png'">
+          <h1 id="hero-title" class="hero-title">Big crunch. Bigger happiness.</h1>
+          <p class="hero-sub">
+            Peanuts, dals, mixtures and fun snacks in handy ₹5 packs.
+            <span class="nowrap"><strong id="hero-count">14 snacks</strong></span>, supplied across <span id="hero-regions">Madhya Pradesh, Uttar Pradesh and Maharashtra</span>.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-red btn-lg" href="#featured">Explore our snacks <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="contact.html#enquiry">Send an enquiry</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-media" id="hero-media"></div>
+          <div class="hero-packs" id="hero-packs"></div>
+          <svg class="hero-squiggle" viewBox="0 0 160 60" aria-hidden="true"><path d="M4 40c18-30 34-30 44 0s28 30 40 0 30-30 40 0 22 18 28 6" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Our snacks">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+
+    <!-- FEATURED -->
+    <section class="featured" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">The range</p>
+          <h2 id="featured-title" class="section-title">Pick a pack</h2>
+          <p class="section-lede">Swipe, drag or use the arrows. Tap a pack to see more.</p>
+        </div>
+        <div id="featured-cf" class="cf-featured" data-reveal style="--d:1"></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <div id="category-sections"></div>
+
+    <!-- HOW TO ORDER -->
+    <section class="steps" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Ordering</p>
+          <h2 id="steps-title" class="section-title">How to order</h2>
+          <p class="section-lede">We take orders by enquiry. No online payment on this site.</p>
+        </div>
+        <ol class="steps-list">
+          <li data-reveal style="--d:0"><span class="step-n">1</span><h3>Choose your snacks</h3><p>Browse the range and note what you need.</p></li>
+          <li data-reveal style="--d:1"><span class="step-n">2</span><h3>Send an enquiry</h3><p>Message us on WhatsApp or fill in the enquiry form with your city and quantity.</p></li>
+          <li data-reveal style="--d:2"><span class="step-n">3</span><h3>We get back to you</h3><p>Our team replies with availability and supply details for your area.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SUPPLY -->
+    <section class="supply" aria-labelledby="supply-title">
+      <div class="container supply-grid">
+        <div data-reveal>
+          <p class="eyebrow eyebrow-light">For shops and distributors</p>
+          <h2 id="supply-title" class="section-title light">Stocking Nimco's in your area?</h2>
+          <p class="supply-text">We supply in these states. Shopkeepers, wholesalers and distributors can enquire for bulk orders.</p>
+          <div class="supply-ctas">
+            <a class="btn btn-wa" data-wa-general href="https://wa.me/917999695545" target="_blank" rel="noopener">WhatsApp us</a>
+            <a class="btn btn-light" href="contact.html#enquiry">Fill the enquiry form</a>
+          </div>
+        </div>
+        <ul class="region-list" id="region-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <noscript><p class="noscript">Please turn on JavaScript to browse our products, or call us on +91 77488 88028.</p></noscript>
+
+  <script src="js/config/site-config.js"></script>
+  <script src="js/data/categories.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

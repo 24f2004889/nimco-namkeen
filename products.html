@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our products | Nimcos Foods</title>
+  <meta name="description" content="Browse all Nimco's snacks by category: peanuts, dal and matar, mixtures and bhujia, and fun snacks. Enquire on WhatsApp.">
+  <meta name="theme-color" content="#FFF6E6">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-products">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero catalogue-hero" id="catalogue-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span id="crumb-current">Products</span></nav>
+        <h1 class="page-title" id="catalogue-title">All products</h1>
+        <p class="page-lede" id="catalogue-lede">Every Nimco's snack in one place. Search by name or pick a category.</p>
+      </div>
+    </section>
+
+    <section class="catalogue container" aria-label="Product catalogue">
+      <div class="cat-toolbar">
+        <div class="search-box">
+          <label for="q" class="sr-only">Search products</label>
+          <span class="search-ico" aria-hidden="true"></span>
+          <input id="q" type="search" placeholder="Search snacks, e.g. peanuts" autocomplete="off">
+          <button type="button" class="search-clear" id="q-clear" aria-label="Clear search" hidden></button>
+        </div>
+        <div class="chip-row" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="result-bar">
+        <p id="result-count" aria-live="polite"></p>
+        <button type="button" class="link-btn" id="clear-filters" hidden>Clear filters</button>
+      </div>
+
+      <div class="p-grid" id="grid"></div>
+
+      <div class="empty" id="empty" hidden>
+        <h2>No snacks match that search</h2>
+        <p>Try a shorter word like “dal” or “mix”, or ask us directly. We may have it.</p>
+        <div class="empty-actions">
+          <button type="button" class="btn btn-dark" id="empty-reset">Show all products</button>
+          <a class="btn btn-wa" id="empty-wa" href="https://wa.me/917999695545" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="noscript">Please turn on JavaScript to browse our products, or call us on +91 77488 88028.</p></noscript>
+
+  <script src="js/config/site-config.js"></script>
+  <script src="js/data/categories.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages/products.js"></script>
+</body>
+</html>
